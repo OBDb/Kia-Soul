@@ -1,13 +1,9 @@
 command_id: 7D6.7DE.2106
 test_cases:
 - expected_values:
-    SOUL_FL_TP: 0
-    SOUL_FL_TT: -10
-    SOUL_FR_TP: 0
+    SOUL_FL_TT: 5
     SOUL_FR_TT: 5
-    SOUL_RL_TP: 0
-    SOUL_RL_TT: -10
-    SOUL_RR_TP: 0
+    SOUL_RL_TT: 5
     SOUL_RR_TT: 5
   response: |-
     7DE1022610600287DD6
@@ -16,14 +12,11 @@ test_cases:
     7DE23FC740037000000
     7DE242826B400370000
 - expected_values:
-    SOUL_FL_TP: 0
-    SOUL_FL_TT: -10
-    SOUL_FR_TP: 0
+    SOUL_FL_TT: 5
     SOUL_FR_TT: 5
-    SOUL_RL_TP: 0
-    SOUL_RL_TT: -10
-    SOUL_RR_TP: 0
-    SOUL_RR_TT: 5
+    SOUL_RL_TT: 5
+    SOUL_RR_TP: 34.25
+    SOUL_RR_TT: 35
   response: |-
     7DE1022610600287DD6
     7DE2100370000002879
@@ -31,13 +24,10 @@ test_cases:
     7DE23FC740037000000
     7DE242826B489551E02
 - expected_values:
-    SOUL_FL_TP: 0
-    SOUL_FL_TT: -10
-    SOUL_FR_TP: 0
+    SOUL_FL_TT: 5
     SOUL_FR_TT: 5
-    SOUL_RL_TP: 0
-    SOUL_RL_TT: -10
-    SOUL_RR_TP: 0
+    SOUL_RL_TP: 31.75
+    SOUL_RL_TT: 31
     SOUL_RR_TT: 5
   response: |-
     7DE1022610600287DD6
@@ -46,13 +36,10 @@ test_cases:
     7DE23FC747F510E0000
     7DE242826B400370000
 - expected_values:
-    SOUL_FL_TP: 0
-    SOUL_FL_TT: -10
-    SOUL_FR_TP: 0
+    SOUL_FL_TT: 5
     SOUL_FR_TT: 5
-    SOUL_RL_TP: 0
-    SOUL_RL_TT: -10
-    SOUL_RR_TP: 0
+    SOUL_RL_TP: 31.75
+    SOUL_RL_TT: 32
     SOUL_RR_TT: 5
   response: |-
     7DE1022610600287DD6
@@ -61,14 +48,12 @@ test_cases:
     7DE23FC747F521E0200
     7DE242826B400370000
 - expected_values:
-    SOUL_FL_TP: 0
-    SOUL_FL_TT: -10
-    SOUL_FR_TP: 0
-    SOUL_FR_TT: 5
-    SOUL_RL_TP: 0
-    SOUL_RL_TT: -10
-    SOUL_RR_TP: 1.87537
-    SOUL_RR_TT: 33
+    SOUL_FL_TT: 5
+    SOUL_FR_TP: 34
+    SOUL_FR_TT: 33
+    SOUL_RL_TT: 5
+    SOUL_RR_TP: 33
+    SOUL_RR_TT: 32
   response: |-
     7DE1022610600287DD6
     7DE2100370000002879
@@ -76,14 +61,12 @@ test_cases:
     7DE23FC740037000000
     7DE242826B484521E02
 - expected_values:
-    SOUL_FL_TP: 0
-    SOUL_FL_TT: -10
-    SOUL_FR_TP: 0
-    SOUL_FR_TT: 5
-    SOUL_RL_TP: 0
-    SOUL_RL_TT: -10
-    SOUL_RR_TP: 1.91674
-    SOUL_RR_TT: 34
+    SOUL_FL_TT: 5
+    SOUL_FR_TP: 34.75
+    SOUL_FR_TT: 34
+    SOUL_RL_TP: 32.75
+    SOUL_RL_TT: 34
+    SOUL_RR_TT: 5
   response: |-
     7DE1022610600287DD6
     7DE2100370000002879
@@ -91,14 +74,11 @@ test_cases:
     7DE23FC7483541E0000
     7DE242826B400370000
 - expected_values:
-    SOUL_FL_TP: 0
-    SOUL_FL_TT: -10
-    SOUL_FR_TP: 0
-    SOUL_FR_TT: 5
-    SOUL_RL_TP: 0
-    SOUL_RL_TT: -10
-    SOUL_RR_TP: 2.04085
-    SOUL_RR_TT: 48
+    SOUL_FL_TT: 5
+    SOUL_FR_TP: 37
+    SOUL_FR_TT: 48
+    SOUL_RL_TT: 5
+    SOUL_RR_TT: 5
   response: |-
     7DE1022610600287DD6
     7DE2100370000002879
@@ -106,14 +86,14 @@ test_cases:
     7DE23FC740037000000
     7DE242826B400370000
 - expected_values:
-    SOUL_FL_TP: 0
-    SOUL_FL_TT: -10
-    SOUL_FR_TP: 1.61337
+    SOUL_FL_TP: 29.25
+    SOUL_FL_TT: 10
+    SOUL_FR_TP: 30.5
     SOUL_FR_TT: 10
-    SOUL_RL_TP: 0
-    SOUL_RL_TT: -10
-    SOUL_RR_TP: 1.68232
-    SOUL_RR_TT: 10
+    SOUL_RL_TP: 28.5
+    SOUL_RL_TT: 8
+    SOUL_RR_TP: 29.5
+    SOUL_RR_TT: 9
   response: |-
     7DE1022610600287DD6
     7DE21753C1E02002879
@@ -121,14 +101,14 @@ test_cases:
     7DE23FC74723A1E0200
     7DE242826B4763B1E02
 - expected_values:
-    SOUL_FL_TP: 0
-    SOUL_FL_TT: -10
-    SOUL_FR_TP: 1.62716
-    SOUL_FR_TT: 13
-    SOUL_RL_TP: 0
-    SOUL_RL_TT: -10
-    SOUL_RR_TP: 1.72369
-    SOUL_RR_TT: 15
+    SOUL_FL_TP: 29.5
+    SOUL_FL_TT: 13
+    SOUL_FR_TP: 31.25
+    SOUL_FR_TT: 15
+    SOUL_RL_TP: 29.25
+    SOUL_RL_TT: 13
+    SOUL_RR_TP: 30
+    SOUL_RR_TT: 14
   response: |-
     7DE1022610600287DD6
     7DE21763F1E00002879
@@ -136,14 +116,14 @@ test_cases:
     7DE23FC74753F1E0000
     7DE242826B478401E00
 - expected_values:
-    SOUL_FL_TP: 0
-    SOUL_FL_TT: -10
-    SOUL_FR_TP: 1.75127
+    SOUL_FL_TP: 31.75
+    SOUL_FL_TT: 31
+    SOUL_FR_TP: 33.5
     SOUL_FR_TT: 31
-    SOUL_RL_TP: 0
-    SOUL_RL_TT: -10
-    SOUL_RR_TP: 1.8478
-    SOUL_RR_TT: 31
+    SOUL_RL_TP: 31.5
+    SOUL_RL_TT: 28
+    SOUL_RR_TP: 32.5
+    SOUL_RR_TT: 28
   response: |-
     7DE1022610600287DD6
     7DE217F511E02002879
@@ -151,14 +131,14 @@ test_cases:
     7DE23FC747E4E1E0200
     7DE242826B4824E1E00
 - expected_values:
-    SOUL_FL_TP: 0
-    SOUL_FL_TT: -10
-    SOUL_FR_TP: 1.76506
+    SOUL_FL_TP: 32
+    SOUL_FL_TT: 25
+    SOUL_FR_TP: 33.5
     SOUL_FR_TT: 25
-    SOUL_RL_TP: 0
-    SOUL_RL_TT: -10
-    SOUL_RR_TP: 1.8478
-    SOUL_RR_TT: 25
+    SOUL_RL_TP: 31.5
+    SOUL_RL_TT: 23
+    SOUL_RR_TP: 32.25
+    SOUL_RR_TT: 23
   response: |-
     7DE1022610600287DD6
     7DE21804B1E02002879
@@ -166,14 +146,14 @@ test_cases:
     7DE23FC747E491E0200
     7DE242826B481491E02
 - expected_values:
-    SOUL_FL_TP: 0
-    SOUL_FL_TT: -10
-    SOUL_FR_TP: 1.86159
+    SOUL_FL_TP: 33.75
+    SOUL_FL_TT: 42
+    SOUL_FR_TP: 35.75
     SOUL_FR_TT: 42
-    SOUL_RL_TP: 0
-    SOUL_RL_TT: -10
-    SOUL_RR_TP: 1.9719
-    SOUL_RR_TT: 42
+    SOUL_RL_TP: 33.75
+    SOUL_RL_TT: 41
+    SOUL_RR_TP: 36.5
+    SOUL_RR_TT: 49
   response: |-
     7DE1022610600287DD6
     7DE21875C1E02002879
@@ -181,14 +161,14 @@ test_cases:
     7DE23FC74875B1E0200
     7DE242826B492631E02
 - expected_values:
-    SOUL_FL_TP: 0
-    SOUL_FL_TT: -10
-    SOUL_FR_TP: 1.93053
-    SOUL_FR_TT: 46
-    SOUL_RL_TP: 0
-    SOUL_RL_TT: -10
-    SOUL_RR_TP: 2.01327
-    SOUL_RR_TT: 45
+    SOUL_FL_TP: 35
+    SOUL_FL_TT: 46
+    SOUL_FR_TP: 36.5
+    SOUL_FR_TT: 45
+    SOUL_RL_TP: 34.75
+    SOUL_RL_TT: 45
+    SOUL_RR_TP: 35.75
+    SOUL_RR_TT: 44
   response: |-
     7DE1022610600287DD6
     7DE218C600E00002879
@@ -196,14 +176,14 @@ test_cases:
     7DE23FC748B5F0E0000
     7DE242826B48F5E0E00
 - expected_values:
-    SOUL_FL_TP: 0
-    SOUL_FL_TT: -10
-    SOUL_FR_TP: 1.93053
+    SOUL_FL_TP: 35
+    SOUL_FL_TT: 46
+    SOUL_FR_TP: 36.5
     SOUL_FR_TT: 46
-    SOUL_RL_TP: 0
-    SOUL_RL_TT: -10
-    SOUL_RR_TP: 2.01327
-    SOUL_RR_TT: 46
+    SOUL_RL_TP: 34.75
+    SOUL_RL_TT: 46
+    SOUL_RR_TP: 36
+    SOUL_RR_TT: 45
   response: |-
     7DE1022610600287DD6
     7DE218C600E00002879
